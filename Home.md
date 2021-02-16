@@ -51,4 +51,10 @@
 		* not find entireScreen.jpg in Documents folder
 
 	* Notification
-		* ## "trying to download plugin.notifications from https://github.com/coronalabs/com.coronalabs-plugin.notifications/releases/download/v1/2017.3060-win32-sim.tgz"
+		*  "trying to download plugin.notifications from https://github.com/coronalabs/com.coronalabs-plugin.notifications/releases/download/v1/2017.3060-win32-sim.tgz"
+
+## jetson nano
+
+* same as raspi4 except New Video and Video Player are working.
+
+> HDMI does not play sound. (TODO) Check the configuration to play audio with Jetson Nano.
